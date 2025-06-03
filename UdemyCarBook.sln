@@ -1,0 +1,76 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{D393E604-3E0F-4BA0-8D62-9889368390BF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyCarBook.Domain", "Core\UdemyCarBook.Domain\UdemyCarBook.Domain.csproj", "{5EEB63CD-1FEB-4027-B58E-E92D86E17E05}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{5A317BCF-5EAD-4135-AB4F-EFFF59E4A04B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyCarBooks.Persistence", "Infrastructure\UdemyCarBooks.Persistence\UdemyCarBooks.Persistence.csproj", "{9E62F00C-5E8C-4C45-B0F8-C2FFA694CDE8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{576F8E04-A040-450B-A697-0B0D67391EEB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyCarBooks.WebApi", "..\UdemyCarBook\Presentation\UdemyCarBooks.WebApi\UdemyCarBooks.WebApi.csproj", "{032A4105-C098-4A9C-9FF5-A9B2F86CB13C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyCarBooks.Application", "Core\UdemyCarBooks.Application\UdemyCarBooks.Application.csproj", "{3BE2D3E1-AFC4-45DB-8768-28140ECD3DBA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontends", "Frontends", "{C377893E-397E-46D2-8E2F-091A6630AE35}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyCarBook.WebUI", "..\UdemyCarBook\Frontends\UdemyCarBook.WebUI\UdemyCarBook.WebUI.csproj", "{335104E7-8746-46FB-914D-F1A0F06C92DB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UdemyCarBook.Dto", "..\UdemyCarBook\Frontends\UdemyCarBook.Dto\UdemyCarBook.Dto.csproj", "{58A4C65D-BF78-4C89-A4BD-3F4D44902680}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ToDoList", "ToDoList", "{FCE84771-F13F-4031-8821-3896E96DF5CA}"
+	ProjectSection(SolutionItems) = preProject
+		StatisticList.txt = StatisticList.txt
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5EEB63CD-1FEB-4027-B58E-E92D86E17E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EEB63CD-1FEB-4027-B58E-E92D86E17E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EEB63CD-1FEB-4027-B58E-E92D86E17E05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EEB63CD-1FEB-4027-B58E-E92D86E17E05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E62F00C-5E8C-4C45-B0F8-C2FFA694CDE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E62F00C-5E8C-4C45-B0F8-C2FFA694CDE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E62F00C-5E8C-4C45-B0F8-C2FFA694CDE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E62F00C-5E8C-4C45-B0F8-C2FFA694CDE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{032A4105-C098-4A9C-9FF5-A9B2F86CB13C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{032A4105-C098-4A9C-9FF5-A9B2F86CB13C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{032A4105-C098-4A9C-9FF5-A9B2F86CB13C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{032A4105-C098-4A9C-9FF5-A9B2F86CB13C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BE2D3E1-AFC4-45DB-8768-28140ECD3DBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BE2D3E1-AFC4-45DB-8768-28140ECD3DBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BE2D3E1-AFC4-45DB-8768-28140ECD3DBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BE2D3E1-AFC4-45DB-8768-28140ECD3DBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{335104E7-8746-46FB-914D-F1A0F06C92DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{335104E7-8746-46FB-914D-F1A0F06C92DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{335104E7-8746-46FB-914D-F1A0F06C92DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{335104E7-8746-46FB-914D-F1A0F06C92DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58A4C65D-BF78-4C89-A4BD-3F4D44902680}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58A4C65D-BF78-4C89-A4BD-3F4D44902680}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58A4C65D-BF78-4C89-A4BD-3F4D44902680}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58A4C65D-BF78-4C89-A4BD-3F4D44902680}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5EEB63CD-1FEB-4027-B58E-E92D86E17E05} = {D393E604-3E0F-4BA0-8D62-9889368390BF}
+		{9E62F00C-5E8C-4C45-B0F8-C2FFA694CDE8} = {5A317BCF-5EAD-4135-AB4F-EFFF59E4A04B}
+		{032A4105-C098-4A9C-9FF5-A9B2F86CB13C} = {576F8E04-A040-450B-A697-0B0D67391EEB}
+		{3BE2D3E1-AFC4-45DB-8768-28140ECD3DBA} = {D393E604-3E0F-4BA0-8D62-9889368390BF}
+		{335104E7-8746-46FB-914D-F1A0F06C92DB} = {C377893E-397E-46D2-8E2F-091A6630AE35}
+		{58A4C65D-BF78-4C89-A4BD-3F4D44902680} = {C377893E-397E-46D2-8E2F-091A6630AE35}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D22B07AA-EB96-4F3B-9798-22AE199479A3}
+	EndGlobalSection
+EndGlobal

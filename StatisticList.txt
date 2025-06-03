@@ -1,0 +1,16 @@
+Araba Sayisi
+Lokasyon Sayisi
+Yazar Sayisi
+Blog Sayisi
+Marka Sayisi
+Gunluk Ortalama Arac Kiralama Fiyati
+Haftalik Ortalama Arac Kiralama Fiyati
+Aylik Ortalama Arac Kiralama Fiyati
+Otomatik Vites Araba Sayisi
+En Fazla Aracli Marka
+En Fazla Yorum Alan Blog Basligi
+1000 Km'den Dusuk Araclar
+Benzin veya Dizel Araclar
+Elektirikli Araclar
+En Pahali Arac
+En Ucuz Arac
